@@ -1,9 +1,16 @@
 {
   "id": "local.divider.http-addons",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "http addons ➡️",
   "description": "Visual divider for grouping HTTP/stream addons in Nuvio.",
   "resources": ["catalog"],
   "types": ["other"],
-  "catalogs": []
+  "catalogs": [
+    {
+      "type": "other",
+      "id": "divider-noop",
+      "name": "divider",
+      "showInHome": false
+    }
+  ]
 }

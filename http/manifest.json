@@ -1,7 +1,7 @@
 {
-  "id": "local.divider.http-addons",
-  "version": "1.0.3",
-  "name": "http addons ➡️",
+  "id": "com.xsmash.divider.http",
+  "version": "2.0.0",
+  "name": "http addons >>",
   "description": "Visual divider for grouping HTTP/stream addons in Nuvio.",
   "resources": ["stream"],
   "types": ["movie", "series"],
